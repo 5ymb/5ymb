@@ -8,7 +8,6 @@
   <p align="center">
     <a href="https://www.linkedin.com/in/abdulqader-deawaly-5b161536b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
     <a href="https://tryhackme.com/p/5y"><img src="https://img.shields.io/badge/TryHackMe-212c42?style=for-the-badge&logo=tryhackme&logoColor=red" /></a>
-    <a href="https://x.com/5ymmb"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   </p>
 </div>
 
